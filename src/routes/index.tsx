@@ -26,11 +26,10 @@ const NAV = [
   { id: "contact", label: "Contact" },
 ];
 
-const SUPPORT = [
-  { t: "Mentorship", d: "Guidance from experienced founders and industry experts to help shape early ideas." },
-  { t: "Business Planning", d: "Support in refining business models, strategy and go-to-market plans." },
-  { t: "Networking", d: "Access to a community of peers, mentors, partners and potential customers." },
-  { t: "Funding Guidance", d: "Help understanding funding options and preparing to approach investors." },
+const FEATURES = [
+  { t: "Mentorship & Guidance", d: "Experienced founders and industry experts guide early-stage entrepreneurs — helping them refine ideas, avoid common pitfalls and make confident decisions." },
+  { t: "Business Planning", d: "Structured support to shape a business model, test the market, build a strategy and turn a rough idea into a workable plan." },
+  { t: "Funding & Networking", d: "Connections to investors, incubation grants and a community of peers, partners and mentors that helps young startups grow." },
 ];
 
 const INTERESTS = [
@@ -136,15 +135,20 @@ function Index() {
             </span>
             <h3 className="mt-5 text-3xl font-semibold md:text-4xl">Startup Incubation Centre</h3>
             <p className="mt-4 max-w-3xl text-lg text-muted-foreground">
-              A study of how incubation centres support early-stage entrepreneurs — helping them turn
-              promising ideas into viable businesses through structured guidance and resources.
+              Incubation centres give early-stage entrepreneurs the structure, support and resources they
+              need at the very start — a place to test ideas, learn the basics of running a business and
+              grow with the right people around them.
             </p>
-            <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-              {SUPPORT.map((s, i) => (
-                <div key={s.t} className="rounded-lg border border-border bg-secondary/60 p-5">
-                  <span className="font-display text-sm text-primary">0{i + 1}</span>
-                  <h4 className="mt-2 font-semibold">{s.t}</h4>
-                  <p className="mt-2 text-sm text-muted-foreground">{s.d}</p>
+            <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {FEATURES.map((s, i) => (
+                <div
+                  key={s.t}
+                  className="group relative overflow-hidden rounded-xl border border-border bg-secondary/60 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 hover:shadow-glow"
+                >
+                  <div className="absolute inset-x-0 top-0 h-0.5 bg-gradient-accent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+                  <span className="font-display text-sm font-semibold text-primary">0{i + 1}</span>
+                  <h4 className="mt-3 text-lg font-semibold">{s.t}</h4>
+                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{s.d}</p>
                 </div>
               ))}
             </div>
