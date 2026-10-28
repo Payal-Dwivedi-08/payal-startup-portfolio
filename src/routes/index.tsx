@@ -26,11 +26,10 @@ const NAV = [
   { id: "contact", label: "Contact" },
 ];
 
-const SUPPORT = [
-  { t: "Mentorship", d: "Guidance from experienced founders and industry experts to help shape early ideas." },
-  { t: "Business Planning", d: "Support in refining business models, strategy and go-to-market plans." },
-  { t: "Networking", d: "Access to a community of peers, mentors, partners and potential customers." },
-  { t: "Funding Guidance", d: "Help understanding funding options and preparing to approach investors." },
+const FEATURES = [
+  { t: "Mentorship & Guidance", d: "Experienced founders and industry experts guide early-stage entrepreneurs — helping them refine ideas, avoid common pitfalls and make confident decisions." },
+  { t: "Business Planning", d: "Structured support to shape a business model, test the market, build a strategy and turn a rough idea into a workable plan." },
+  { t: "Funding & Networking", d: "Connections to investors, incubation grants and a community of peers, partners and mentors that helps young startups grow." },
 ];
 
 const INTERESTS = [
