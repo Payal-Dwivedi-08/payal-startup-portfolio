@@ -174,10 +174,10 @@ function Index() {
             </p>
             {/* Replace the placeholder below with the email you'd like to share publicly */}
             <a
-              href="mailto:your.email@example.com"
+              href="mailto:payaldwivedi1408@gmail.com"
               className="mt-6 inline-block font-display text-2xl text-gradient sm:text-3xl"
             >
-              your.email@example.com
+              payaldwivedi1408@gmail.com
             </a>
           </div>
         </Section>
