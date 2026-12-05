@@ -99,6 +99,48 @@
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.8s ease, transform 0.8s ease; }
 .reveal.visible { opacity: 1; transform: none; }
 
+/* Match the hosted assistant to the portfolio without changing its conversation behavior. */
+.vdk-edge.vdk-edge-mode-bubble {
+  --vdk-accent: var(--primary) !important;
+  --webchat-color-accent: var(--primary) !important;
+  --webchat-color-link: var(--primary) !important;
+  --vdk-bg: var(--background) !important;
+  --webchat-color-surface-default: var(--background) !important;
+  --vdk-surface: var(--secondary) !important;
+  --webchat-color-surface-subtle: var(--secondary) !important;
+  --vdk-surface-2: var(--card) !important;
+  --webchat-color-surface-strong: var(--card) !important;
+  --vdk-text: var(--foreground) !important;
+  --webchat-color-text-default: var(--foreground) !important;
+  --vdk-muted: var(--muted-foreground) !important;
+  --webchat-color-text-muted: var(--muted-foreground) !important;
+  --vdk-accent-contrast: var(--primary-foreground) !important;
+  --webchat-color-text-on-accent: var(--primary-foreground) !important;
+  --vdk-accent-icon: var(--primary-foreground) !important;
+  --webchat-color-icon-on-accent: var(--primary-foreground) !important;
+  --vdk-border: var(--border) !important;
+  --webchat-color-border-default: var(--border) !important;
+  --vdk-border-strong: var(--border) !important;
+  --webchat-color-border-strong: var(--border) !important;
+  --vdk-shadow: var(--shadow-glow) !important;
+  --webchat-shadow-l: var(--shadow-glow) !important;
+  --vdk-radius: var(--radius-xl) !important;
+  --webchat-font-sans: var(--font-sans) !important;
+  --webchat-floating-surface: var(--background) !important;
+  --webchat-transcript-background: var(--background) !important;
+  --webchat-user-message-bg: var(--accent) !important;
+  --webchat-user-message-text: var(--foreground) !important;
+  z-index: 9999;
+  right: max(1.25rem, env(safe-area-inset-right));
+  bottom: max(1.25rem, env(safe-area-inset-bottom));
+}
+
+.vdk-edge.vdk-edge-mode-bubble .vdk-edge-launcher {
+  width: 3.5rem;
+  height: 3.5rem;
+  box-shadow: var(--shadow-glow);
+}
+
 @layer base {
   * { border-color: var(--color-border); }
   html { scroll-behavior: smooth; }

@@ -1,5 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { MessageCircle } from "lucide-react";
 import { useEffect, useState } from "react";
+
+import { Button } from "@/components/ui/button";
+import { BOTPRESS_CHAT_URL } from "@/lib/botpress";
 
 const TITLE = "Payal Dwivedi — BBA Student & Aspiring Entrepreneur";
 const DESC =
@@ -152,6 +156,12 @@ function Index() {
                 </div>
               ))}
             </div>
+            <Button asChild variant="outline" size="lg" className="mt-8 w-full sm:w-auto">
+              <a href={BOTPRESS_CHAT_URL} target="_blank" rel="noopener noreferrer">
+                <MessageCircle aria-hidden="true" />
+                Chat with Incubation AI Assistant
+              </a>
+            </Button>
           </article>
         </Section>
 
@@ -179,6 +189,14 @@ function Index() {
             >
               payaldwivedi1408@gmail.com
             </a>
+            <div>
+              <Button asChild variant="outline" size="lg" className="mt-8 w-full sm:w-auto">
+                <a href={BOTPRESS_CHAT_URL} target="_blank" rel="noopener noreferrer">
+                  <MessageCircle aria-hidden="true" />
+                  Chat with Incubation AI Assistant
+                </a>
+              </Button>
+            </div>
           </div>
         </Section>
       </main>

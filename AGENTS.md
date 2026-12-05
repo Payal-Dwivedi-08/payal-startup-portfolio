@@ -8,3 +8,5 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+- Load the Botpress webchat through a dedicated root-mounted React integration that adds vendor assets after hydration, keeping third-party scripts and DOM out of SSR.
